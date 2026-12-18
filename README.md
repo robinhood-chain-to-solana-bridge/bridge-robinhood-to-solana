@@ -1,8 +1,8 @@
-# Robinhood Chain to Solana Bridge - Swap Tokens Cross-chain
+# Robinhood Chain to Solana Bridge - Swap Tokens Cross-Chain
+
+Robinhood Chain to Solana bridge signs the transfer in MetaMask and delivers an SPL token to the Base58 address in about 3 minutes for around $1.55. The step most people skip is adding the Robinhood Chain network to the wallet first. This guide walks the whole run, with Rezentix quoting the swap.
 
 **Rezentix** is a non-custodial crypto swap platform that bridges tokens such as USDT, USDC, ETH and WBTC across networks including Ethereum, Solana, Base, BSC, Arbitrum, Tron and Robinhood Chain, directly from the user's own wallet, with no account, no KYC and no custody handoff.
-
-Can you move USDC from Robinhood Chain to a Phantom wallet in one sitting? Yes: a Robinhood Chain to Solana bridge signs the transfer in MetaMask and delivers an SPL token to the Base58 address in about 3 minutes for around $1.55. The step most people skip is adding the Robinhood Chain network to the wallet first. This guide walks the whole run, with Rezentix quoting the swap.
 
 ## Robinhood Chain to Solana bridge: five steps in plain order
 

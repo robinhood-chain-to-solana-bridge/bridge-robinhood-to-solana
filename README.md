@@ -1,65 +1,81 @@
-# Robinhood Chain to Solana Bridge
+<div align="center">
 
-The **Robinhood Chain to Solana bridge** by Rezentix moves ETH out of your Robinhood-linked wallet and delivers native SOL in your own Solana wallet within minutes — non-custodial end to end, with the rate locked before you sign anything.
+<img src="https://github.com/robinhood-chain-to-solana-bridge/bridge-robinhood-to-solana/raw/main/robinhood-chain-to-solana-bridge-pair-selector.jpg" width="640" alt="Robinhood Chain to Solana bridge interface">
 
-<img src="robinhood-chain-to-solana-bridge-pair-selector.jpg" width="100%" alt="Robinhood Chain to Solana bridge — pair selector showing ETH to SOL route">
+### Instant · Non-Custodial · No KYC
 
-## 🟢 [SWAP NOW ON REZENTIX →](https://rezentix.com/)
+![Route](https://img.shields.io/badge/route-Robinhood_Chain_%E2%86%92_Solana-green?style=for-the-badge)
+![Status](https://img.shields.io/badge/status-live-brightgreen?style=for-the-badge)
+![KYC](https://img.shields.io/badge/KYC-none-success?style=for-the-badge)
+![Custody](https://img.shields.io/badge/custody-self,_non--custodial-blue?style=for-the-badge)
 
-*No KYC · Non-custodial · Rate shown upfront · Powered by Rezentix*
+**[⬇️ LAUNCH BRIDGE ⬇️](https://rezentix.com/)**
+
+</div>
 
 ---
 
-## What this bridge does
+# Robinhood Chain to Solana Bridge
 
-Robinhood opened its own blockchain, and ETH is the only asset that can currently exit it. Most users hold small ETH balances inside the app with no practical way to deploy them elsewhere. This bridge solves exactly that gap: you connect the self-custody wallet linked to Robinhood Chain, select Solana as the destination, and the interface handles conversion to native SOL automatically.
+**Robinhood Chain to Solana bridge** by Rezentix: ETH out of your Robinhood-linked wallet, native SOL into your own wallet, minutes end-to-end, rate locked before signing.
 
-Nothing is parked on a third-party platform during the transfer. There is no deposit address belonging to an exchange, no custody handoff at any point, and no identity verification step anywhere in the flow. You sign once and the funds settle directly into the destination wallet.
+## Quick start
 
-## How to bridge Robinhood Chain to Solana
+1. Connect wallet holding ETH (Robinhood Chain side)
+2. Route: Robinhood Chain → Solana, enter amount
+3. Quote locked → sign once → SOL lands
 
-1. **Connect your wallet** — open Rezentix and connect the wallet holding your ETH on Robinhood Chain.
-2. **Select the route** — choose Robinhood Chain as source, Solana as destination, enter the amount.
-3. **Check the quote** — the full rate displays before signing, including fees. What you see is what lands.
-4. **Sign once** — confirm the transaction in your wallet.
-5. **Receive native SOL** — funds arrive spendable in your Solana wallet within minutes, ready for gas or trading.
-
-## Supported transfers
+## App specs
 
 | Parameter | Detail |
 |---|---|
 | Source asset | ETH (Robinhood Chain) |
-| Destination asset | SOL — native, not wrapped |
-| Direction | One-way out of Robinhood Chain (ETH-only exit rule) |
-| Custody | Self-custody start to finish |
-| Verification | None — no KYC, no accounts |
+| Destination | SOL — native, not wrapped |
+| Direction | Outbound only (ETH-only exit rule) |
+| Custody | Self-custody, start to finish |
+| KYC | None |
 | Quote behavior | Locked from confirmation to delivery |
+| Typical time | Under 10 minutes |
 
 ## Why traders pick this route
 
-- **Speed** — minutes end to end, versus hours through centralized exchange stopovers
-- **Cost** — single transfer fee instead of the double withdrawals a CEX detour charges
-- **Simplicity** — three clicks: connect, quote, sign
-- **Privacy** — no identity documents, no email required, no account creation
-- **Certainty** — the quoted rate is honored; no drift between screen and settlement
+| Benefit | What it means |
+|---|---|
+| Speed | Minutes end to end vs hours through CEX stopovers |
+| Cost | One transfer fee instead of double CEX withdrawals |
+| Privacy | No identity docs, no email, no account |
+| Certainty | Quoted rate honored — no screen-vs-settlement drift |
+
+## Supported chains and assets
+
+| Network side | Asset |
+|---|---|
+| Source: Robinhood Chain | ETH |
+| Destination: Solana | SOL (native) |
 
 ## FAQ
 
 **Is there KYC on this bridge?**
-No. Rezentix never requests identity documents. Wallet connection and one signature are the entire process.
+No. Wallet connection plus one signature is the entire process.
 
 **How long does the Robinhood Chain to Solana transfer take?**
-Minutes end to end. Network conditions affect the destination-side settlement slightly, but transfers complete well under ten minutes in normal conditions.
+Minutes under normal network conditions; never parked mid-route on an exchange.
 
 **What arrives on the Solana side?**
-Native SOL. Not wrapped, not pegged, no claim transaction afterward — ready to spend immediately.
+Native SOL — not wrapped, not pegged, spendable immediately, no claim step.
 
 **Can other assets besides ETH exit Robinhood Chain?**
-Currently ETH is the only asset with an outbound path. Plan holdings accordingly before moving size into the app.
+Currently ETH only. Plan holdings accordingly before moving size into the app.
 
-**Where does the swap happen?**
-Through the Rezentix interface — connect at [rezentix.com](https://rezentix.com/) and the route executes directly between the two wallets.
+**Where does the swap execute?**
+Via Rezentix's non-custodial interface at [rezentix.com](https://rezentix.com/).
 
 ---
 
-🟢 **[OPEN THE BRIDGE ON REZENTIX →](https://rezentix.com/)**
+<div align="center">
+
+**[🟢 OPEN THE BRIDGE ON REZENTIX ⬇️](https://rezentix.com/)**
+
+Instant swaps · Non-custodial · Rate locked upfront
+
+</div>

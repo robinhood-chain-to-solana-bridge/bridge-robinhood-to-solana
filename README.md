@@ -12,6 +12,8 @@ Can you move USDC from Robinhood Chain to a Phantom wallet in one sitting? Yes: 
 4. **Choose the token and enter the amount.** USDC and USDT arrive as SPL tokens, and the quote shows a floor.
 5. **Approve and confirm, then watch the Solana side.** Rezentix quotes roughly 3 minutes, and Phantom shows the SPL balance on arrival.
 
+![Robinhood Chain to Solana bridge page with source network, network name and arrival estimate](robinhood-chain-to-solana-bridge-pair-selector.jpg)
+
 ## How long to bridge ETH from Robinhood Chain to Solana?
 
 - **Transfer duration:** Roughly 3 minutes, and Rezentix shows each stage as it lands.

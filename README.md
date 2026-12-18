@@ -2,18 +2,15 @@
 
 <img src="https://github.com/robinhood-chain-to-solana-bridge/bridge-robinhood-to-solana/raw/main/robinhood-chain-to-solana-bridge-pair-selector.jpg" width="640" alt="Robinhood Chain to Solana bridge interface">
 
-### Instant · Non-Custodial · No KYC
+###  Instant · Non-Custodial · No KYC
 
-![Route](https://img.shields.io/badge/route-Robinhood_Chain_%E2%86%92_Solana-green?style=for-the-badge)
-![Status](https://img.shields.io/badge/status-live-brightgreen?style=for-the-badge)
-![KYC](https://img.shields.io/badge/KYC-none-success?style=for-the-badge)
-![Custody](https://img.shields.io/badge/custody-self,_non--custodial-blue?style=for-the-badge)
+## 🟢 [SWAP NOW ON REZENTIX →](https://rezentix.com/)
 
-**[⬇️ LAUNCH BRIDGE ⬇️](https://rezentix.com/)**
+
+
+
 
 </div>
-
----
 
 # Robinhood Chain to Solana Bridge
 
@@ -74,8 +71,8 @@ Via Rezentix's non-custodial interface at [rezentix.com](https://rezentix.com/).
 
 <div align="center">
 
-**[🟢 OPEN THE BRIDGE ON REZENTIX ⬇️](https://rezentix.com/)**
+## 🟢 [SWAP NOW ON REZENTIX →](https://rezentix.com/)
 
-Instant swaps · Non-custodial · Rate locked upfront
+**Instant swaps** · Non-custodial · Rate locked upfront
 
 </div>

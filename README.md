@@ -38,7 +38,7 @@
 |---|---|
 | Speed | Minutes end to end vs hours through CEX stopovers |
 | Cost | One transfer fee instead of double CEX withdrawals |
-| Privacy | No identity docs, no email, no account |
+| Privacy | No identity docs, no email, no verification |
 | Certainty | Quoted rate honored — no screen-vs-settlement drift |
 
 ## Supported chains and assets
